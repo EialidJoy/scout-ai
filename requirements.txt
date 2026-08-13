@@ -1,0 +1,24 @@
+# anthropic model for ScoutAI brain
+anthropic>=0.42.0          # Anthropic Python SDK for Claude API calls
+
+# Environment management
+python-dotenv>=1.0.0       # Loads your API key from .env file so it's never hardcoded
+
+# Calendar integration
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.0.0
+
+# Audio transcription
+openai-whisper>=20231117   # Local speech-to-text, runs without GPU
+
+# Web search for new contacts
+duckduckgo-search>=6.0.0  # Free web search, no API key needed
+beautifulsoup4>=4.12.0     # HTML parsing for scraping contact info
+requests>=2.31.0           # HTTP requests
+
+# MCP server
+mcp[cli]>=1.0.0            # Model Context Protocol for Claude Desktop
+
+# Testing
+pytest>=8.0.0
